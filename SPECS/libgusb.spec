@@ -1,7 +1,7 @@
 Summary:   GLib wrapper around libusb1
 Name:      libgusb
-Version:   0.3.6
-Release:   3%{?dist}
+Version:   0.3.8
+Release:   1%{?dist}
 License:   LGPLv2+
 URL:       https://github.com/hughsie/libgusb
 Source0:   http://people.freedesktop.org/~hughsient/releases/%{name}-%{version}.tar.xz
@@ -55,6 +55,14 @@ GLib headers and libraries for gusb.
 %{_datadir}/vala/vapi/gusb.vapi
 
 %changelog
+* Wed Oct 06 2021 Richard Hughes <richard@hughsie.com> 0.3.8-1
+- New upstream version
+- Add new API requested by fwupd
+- Add the GUsbEndpoint methods to the docs
+- Fix hotplug handling and signal emission during enumerate
+- Do not double-reference USB devices
+- Resolves: rhbz#1965885
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 0.3.6-3
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
